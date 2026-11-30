@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796028008831,
+  "savedAt": 1796028018167,
   "points": [
     {
       "id": "9955db12-c7be-47a9-b570-33289c6e3699",
@@ -507,6 +507,6 @@
       "slot": "pm"
     }
   ],
-  "mode": "transit",
+  "mode": "walking",
   "city": "杭州市"
 }
