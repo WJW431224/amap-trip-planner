@@ -2249,6 +2249,13 @@
   line-height: 1.6;
 }
 
+.share-warn {
+  color: #9c4d00;
+  background: #fff7ed;
+  border-radius: 8px;
+  padding: 7px 9px;
+}
+
 .share-url {
   width: 100%;
   padding: 9px 10px;

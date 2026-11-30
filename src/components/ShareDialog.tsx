@@ -50,6 +50,13 @@ export default function ShareDialog({ open, url, onClose }: ShareDialogProps) {
           行程本身存在你电脑的浏览器里，所以链接得带上地址里那串参数，对方才看得到同一份行程。
         </p>
 
+        {url.length > 1600 ? (
+          <p className="share-tip share-warn">
+            这条链接太长了（{url.length} 字符）。标点一多，手机端（尤其苹果微信）会被截断，托管在
+            GitHub Pages 时甚至会直接报“URI Too Long”。建议减少标点后再分享，或改用导出/导入。
+          </p>
+        ) : null}
+
         <textarea
           ref={inputRef}
           className="share-url"

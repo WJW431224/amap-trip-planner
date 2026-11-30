@@ -918,6 +918,12 @@ export default function PlannerPage({ credentials, bundledTrip }: PlannerPagePro
         mode: state.mode,
         city: state.city,
       });
+      // 行程太长时不要把参数写进地址栏：GitHub Pages 对超长 URI 直接返回 414，
+      // iOS 微信/Safari 也会把长链接截断。这种情况行程只留在本机存储里。
+      if (next.length > 1600) {
+        clearTripParam();
+        return;
+      }
       const current = `${window.location.search}${window.location.hash}`;
       if (current !== next) {
         window.history.replaceState(
