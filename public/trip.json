@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796004243452,
+  "savedAt": 1796004249520,
   "points": [
     {
       "id": "61f6094b-906d-4280-a93b-6cf884b9db35",
@@ -435,18 +435,6 @@
       "slot": "am"
     },
     {
-      "id": "f1bcdb94-06eb-4667-93f4-54f612afddb4",
-      "name": "书圣故里",
-      "coord": {
-        "lng": 120.58574,
-        "lat": 30.008014
-      },
-      "address": "西街92号",
-      "source": "search",
-      "day": 5,
-      "slot": "am"
-    },
-    {
       "id": "05db6829-2052-4d21-bd57-efaa61df2301",
       "name": "浙江省绍兴市越城区府山街道广宁桥直街4号八字桥历史街区",
       "coord": {
@@ -455,6 +443,18 @@
       },
       "address": "浙江省绍兴市越城区府山街道广宁桥直街4号八字桥历史街区",
       "source": "map",
+      "day": 5,
+      "slot": "am"
+    },
+    {
+      "id": "f1bcdb94-06eb-4667-93f4-54f612afddb4",
+      "name": "书圣故里",
+      "coord": {
+        "lng": 120.58574,
+        "lat": 30.008014
+      },
+      "address": "西街92号",
+      "source": "search",
       "day": 5,
       "slot": "am"
     },
