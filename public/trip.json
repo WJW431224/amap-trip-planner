@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796004414127,
+  "savedAt": 1796004464719,
   "points": [
     {
       "id": "61f6094b-906d-4280-a93b-6cf884b9db35",
@@ -471,17 +471,6 @@
       "slot": "am"
     },
     {
-      "id": "85da1ff5-9f8e-4060-bf0f-2bfea4d6607b",
-      "name": "仓桥直街254号",
-      "coord": {
-        "lng": 120.577716,
-        "lat": 29.996808
-      },
-      "source": "search",
-      "day": 5,
-      "slot": "am"
-    },
-    {
       "id": "43645864-2031-4ceb-bdbe-0fbccb85bc1e",
       "name": "老爷爷书店",
       "coord": {
@@ -489,6 +478,17 @@
         "lat": 30.007956
       },
       "address": "西街94号",
+      "source": "search",
+      "day": 5,
+      "slot": "am"
+    },
+    {
+      "id": "85da1ff5-9f8e-4060-bf0f-2bfea4d6607b",
+      "name": "仓桥直街254号",
+      "coord": {
+        "lng": 120.577716,
+        "lat": 29.996808
+      },
       "source": "search",
       "day": 5,
       "slot": "am"
