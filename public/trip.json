@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796004298767,
+  "savedAt": 1796004330552,
   "points": [
     {
       "id": "61f6094b-906d-4280-a93b-6cf884b9db35",
@@ -466,6 +466,17 @@
         "lat": 30.00803
       },
       "address": "浙江省绍兴市越城区府山街道书圣故里",
+      "source": "search",
+      "day": 5,
+      "slot": "am"
+    },
+    {
+      "id": "85da1ff5-9f8e-4060-bf0f-2bfea4d6607b",
+      "name": "仓桥直街254号",
+      "coord": {
+        "lng": 120.577716,
+        "lat": 29.996808
+      },
       "source": "search",
       "day": 5,
       "slot": "am"
