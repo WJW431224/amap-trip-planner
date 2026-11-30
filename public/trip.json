@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796028130887,
+  "savedAt": 1796028158963,
   "points": [
     {
       "id": "9955db12-c7be-47a9-b570-33289c6e3699",
@@ -178,18 +178,6 @@
         "lat": 30.261646
       },
       "address": "浙江省杭州市拱墅区武林街道武林街道长寿社区杭州武林夜市",
-      "source": "search",
-      "day": 2,
-      "slot": "night"
-    },
-    {
-      "id": "0ca04d31-5ed4-4c33-a0ad-3f11041d2e81",
-      "name": "杭州龙坞茶镇",
-      "coord": {
-        "lng": 120.056942,
-        "lat": 30.183379
-      },
-      "address": "灵龙路与葛衙庄街交叉口东40米",
       "source": "search",
       "day": 2,
       "slot": "night"
