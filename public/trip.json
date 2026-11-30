@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796004132739,
+  "savedAt": 1796004145740,
   "points": [
     {
       "id": "61f6094b-906d-4280-a93b-6cf884b9db35",
@@ -431,6 +431,18 @@
       },
       "address": "浙江省绍兴市越城区塔山街道绍兴鲁迅故居三味书屋鲁迅故里",
       "source": "map",
+      "day": 5,
+      "slot": "am"
+    },
+    {
+      "id": "f1bcdb94-06eb-4667-93f4-54f612afddb4",
+      "name": "书圣故里",
+      "coord": {
+        "lng": 120.58574,
+        "lat": 30.008014
+      },
+      "address": "西街92号",
+      "source": "search",
       "day": 5,
       "slot": "am"
     }
