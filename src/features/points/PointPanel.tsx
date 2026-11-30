@@ -117,6 +117,7 @@ export default function PointPanel({
     if (dragPoint === null) return;
 
     const handleMove = (event: PointerEvent) => {
+      autoScrollEdge(event.clientY);
       const element = document.elementFromPoint(event.clientX, event.clientY);
       const target = element?.closest('[data-point-id]') as HTMLElement | null;
       const id = target?.dataset.pointId ?? null;
@@ -166,12 +167,37 @@ export default function PointPanel({
     }, 260);
   }
 
+  // 拖到列表上/下边缘时自动滚动，否则长列表里没法把点拖到屏幕外。
+  function autoScrollEdge(clientY: number) {
+    const scroller = document.querySelector('.slot-scroll') as HTMLElement | null;
+    if (!scroller) return;
+    const rect = scroller.getBoundingClientRect();
+    const edge = 64;
+    if (clientY < rect.top + edge) scroller.scrollTop -= 12;
+    else if (clientY > rect.bottom - edge) scroller.scrollTop += 12;
+  }
+
   function cancelPointPress() {
     if (pointPressTimer.current) {
       window.clearTimeout(pointPressTimer.current);
       pointPressTimer.current = null;
     }
   }
+
+  // 手机端关键补丁：长按进入拖拽后，必须用非 passive 的 touchmove 拦掉默认滚动。
+  // 否则手指一动浏览器就开始滚列表，随即抛出 pointercancel，拖拽直接断掉。
+  useEffect(() => {
+    if (dragDay === null && dragPoint === null) return;
+
+    const stopScroll = (event: TouchEvent) => {
+      if (event.cancelable) event.preventDefault();
+    };
+
+    window.addEventListener('touchmove', stopScroll, { passive: false });
+    return () => {
+      window.removeEventListener('touchmove', stopScroll);
+    };
+  }, [dragDay, dragPoint]);
 
   // 行内改名：替代原生 prompt，手机上输入体验更好。
   const [editingId, setEditingId] = useState<string | null>(null);
