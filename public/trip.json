@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796022272923,
+  "savedAt": 1796022368676,
   "points": [
     {
       "id": "61f6094b-906d-4280-a93b-6cf884b9db35",
@@ -285,6 +285,18 @@
         "lat": 29.926031
       },
       "address": "兰亭街道兰亭村(奇石王宫景区西北49.1公里)",
+      "source": "search",
+      "day": 3,
+      "slot": "pm"
+    },
+    {
+      "id": "b95eb7fc-38ad-40eb-8e76-13d92f06041f",
+      "name": "绍兴东湖风景区",
+      "coord": {
+        "lng": 120.632047,
+        "lat": 29.998452
+      },
+      "address": "皋埠街道云东路",
       "source": "search",
       "day": 3,
       "slot": "pm"
