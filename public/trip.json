@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796188838006,
+  "savedAt": 1796188849474,
   "points": [
     {
       "id": "shared-0-1793798998323",
@@ -409,18 +409,6 @@
       "source": "search",
       "day": 5,
       "slot": "am"
-    },
-    {
-      "id": "shared-27-1793798998323",
-      "name": "浙江省博物馆(之江馆区)",
-      "coord": {
-        "lng": 120.101745,
-        "lat": 30.159662
-      },
-      "address": "之江文化中心",
-      "source": "search",
-      "day": 5,
-      "slot": "pm"
     },
     {
       "id": "782b6e65-77c2-4389-989f-4fa4f12d5185",
