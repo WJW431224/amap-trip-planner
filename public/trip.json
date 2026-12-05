@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796439889563,
+  "savedAt": 1796439943600,
   "points": [
     {
       "id": "shared-0-1793798998323",
@@ -123,6 +123,18 @@
       "slot": "pm"
     },
     {
+      "id": "c7292e6e-06c2-4ac9-bde1-3d4b351d06a4",
+      "name": "鲁迅故里-鲁迅故居",
+      "coord": {
+        "lng": 120.585083,
+        "lat": 29.992073
+      },
+      "address": "鲁迅中路241号(鲁迅故里地铁站A2口步行480米)",
+      "source": "search",
+      "day": 3,
+      "slot": "am"
+    },
+    {
       "id": "a323ffd9-68a2-430c-be2e-86b3e2c6fc6b",
       "name": "兰亭景区",
       "coord": {
@@ -142,18 +154,6 @@
         "lat": 29.998452
       },
       "address": "皋埠街道云东路",
-      "source": "search",
-      "day": 3,
-      "slot": "pm"
-    },
-    {
-      "id": "c7292e6e-06c2-4ac9-bde1-3d4b351d06a4",
-      "name": "鲁迅故里-鲁迅故居",
-      "coord": {
-        "lng": 120.585083,
-        "lat": 29.992073
-      },
-      "address": "鲁迅中路241号(鲁迅故里地铁站A2口步行480米)",
       "source": "search",
       "day": 3,
       "slot": "pm"
