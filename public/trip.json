@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796439848475,
+  "savedAt": 1796439889563,
   "points": [
     {
       "id": "shared-0-1793798998323",
@@ -154,6 +154,18 @@
         "lat": 29.992073
       },
       "address": "鲁迅中路241号(鲁迅故里地铁站A2口步行480米)",
+      "source": "search",
+      "day": 3,
+      "slot": "pm"
+    },
+    {
+      "id": "f8adebe4-9928-4739-aa96-84fbe7ca3600",
+      "name": "八字桥",
+      "coord": {
+        "lng": 120.591561,
+        "lat": 29.999705
+      },
+      "address": "八字桥直街",
       "source": "search",
       "day": 3,
       "slot": "pm"
