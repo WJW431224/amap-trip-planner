@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "savedAt": 1796439943600,
+  "savedAt": 1796439945904,
   "points": [
     {
       "id": "shared-0-1793798998323",
@@ -135,6 +135,18 @@
       "slot": "am"
     },
     {
+      "id": "f8adebe4-9928-4739-aa96-84fbe7ca3600",
+      "name": "八字桥",
+      "coord": {
+        "lng": 120.591561,
+        "lat": 29.999705
+      },
+      "address": "八字桥直街",
+      "source": "search",
+      "day": 3,
+      "slot": "am"
+    },
+    {
       "id": "a323ffd9-68a2-430c-be2e-86b3e2c6fc6b",
       "name": "兰亭景区",
       "coord": {
@@ -154,18 +166,6 @@
         "lat": 29.998452
       },
       "address": "皋埠街道云东路",
-      "source": "search",
-      "day": 3,
-      "slot": "pm"
-    },
-    {
-      "id": "f8adebe4-9928-4739-aa96-84fbe7ca3600",
-      "name": "八字桥",
-      "coord": {
-        "lng": 120.591561,
-        "lat": 29.999705
-      },
-      "address": "八字桥直街",
       "source": "search",
       "day": 3,
       "slot": "pm"
